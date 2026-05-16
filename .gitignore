@@ -1,0 +1,17 @@
+# Binary and Object files
+*.exe
+*.o
+*.obj
+*.s
+*.asm
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+.vs/
+bin/
+obj/
